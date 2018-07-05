@@ -6,16 +6,16 @@ If you get the red light error do the following,
 
 flash back to original firmware
 
-`sudo dfu-programmer at32uc3b1256 erase `
-`sudo dfu-programmer at32uc3b1256 flash --suppress-bootloader-mem Firmware/duck_v2.1.hex`
-`sudo dfu-programmer at32uc3b1256 reset`
+* `sudo dfu-programmer at32uc3b1256 erase `
+* `sudo dfu-programmer at32uc3b1256 flash --suppress-bootloader-mem Firmware/duck_v2.1.hex`
+* `sudo dfu-programmer at32uc3b1256 reset`
 
 
 Then flash to twin ducky
 
-`sudo dfu-programmer at32uc3b1256 erase `
-`sudo dfu-programmer at32uc3b1256 flash --suppress-bootloader-mem Firmware/c_duck_v2.1hex`
-`sudo dfu-programmer at32uc3b1256 reset`
+* `sudo dfu-programmer at32uc3b1256 erase `
+* `sudo dfu-programmer at32uc3b1256 flash --suppress-bootloader-mem Firmware/c_duck_v2.1hex`
+* `sudo dfu-programmer at32uc3b1256 reset`
 
 
 
