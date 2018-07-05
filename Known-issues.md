@@ -8,6 +8,6 @@ Known issue when flashing the following firmware,
 * Twin Ducky (c_duck_v2.1.hex)
 
 
-Fix
+**Fix**
 
-Flash back to duck_v2.hex
+`Flash back to duck_v2.1.hex`
